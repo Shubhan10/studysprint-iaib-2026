@@ -54,6 +54,23 @@ StudySprint is a zero-auth, browser-based study planner that helps students log 
 
 ---
 
+## Screenshots
+
+> *(Make sure your image filenames inside the `screenshots/` folder match the names below.)*
+
+| Desktop Dashboard |
+| :---: | :---: |
+| ![Desktop Dashboard]
+(Screenshot (51).png) 
+(Screenshot (52).png)
+(Screenshot (53).png)
+(Screenshot (54).png)
+(Screenshot (55).png)
+(Screenshot (56).png)
+(Screenshot (57).png ) | 
+
+---
+
 ## Run Locally
 
 ```bash
