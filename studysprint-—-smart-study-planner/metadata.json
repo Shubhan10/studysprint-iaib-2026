@@ -1,0 +1,6 @@
+{
+  "name": "StudySprint — Smart Study Planner",
+  "description": "Log daily study sessions, track weekly hour targets, spot neglected or low-confidence subjects with smart alerts, and stay focused with a Pomodoro timer and exam countdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
